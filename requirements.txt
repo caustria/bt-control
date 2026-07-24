@@ -1,0 +1,3 @@
+bleak==0.22.3
+bluetooth-mesh-network==0.9.5
+cryptography>=41,<47
